@@ -24,9 +24,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a software engineer specialising in computer architecture and systems engineering. My interests lie in
-understanding how hardware and software interact to build fast, efficient, and reliable computing systems. I hold an
-MSc in Computer Science from ETH Zürich and a First Class BSc from the University of Bristol.
+I am a software engineer with experience in AI coding assistants, backend systems and computer architecture.
+My interests lie in understanding how hardware and software interact to build fast, efficient,
+and reliable computing systems.
+I hold an MSc in Computer Science from ETH Zürich and a First Class BSc from the University of Bristol.
 
 Throughout my career, I have worked on projects ranging from backend systems and distributed graph analytics to
 AI-assisted developer tools. Today, my focus is on processor microarchitecture, performance optimisation, and CPU
