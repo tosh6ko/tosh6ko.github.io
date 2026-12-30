@@ -24,14 +24,14 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a software engineer with experience in AI coding assistants, backend systems and computer architecture.
-My interests lie in understanding how hardware and software interact to build fast, efficient,
-and reliable computing systems.
+I am a software engineer with experience in AI coding assistants, backend systems, and computer architecture.
+My interests lie in building fast, efficient, and reliable software systems.
 I hold an MSc in Computer Science from ETH Zurich and a First Class BSc from the University of Bristol.
 
-Throughout my career, I have worked on projects ranging from backend systems and distributed graph analytics to
-AI-assisted developer tools. Today, my focus is on processor microarchitecture, performance optimisation, and CPU
-design, where I collaborate with both hardware and software engineers to improve next-generation computing platforms.
+Throughout my career, I have worked on projects ranging from backend systems and graph analytics to
+AI-assisted developer tools.
+Most recently, I have worked on processor microarchitecture and performance optimisation, implementing and evaluating
+ideas in a trace-driven simulator in C++ and collaborating with both hardware and software engineers.
 
 Outside of engineering, I enjoy playing table football, building side projects, and spending time with simulation
 games such as Cities: Skylines and Minecraft.
