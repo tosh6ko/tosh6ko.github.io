@@ -25,7 +25,7 @@ latest_posts:
 ---
 
 I am a software engineer with experience in AI coding assistants, backend systems, and computer architecture.
-My interests lie in building fast, efficient, and reliable software systems.
+My interests lie in building fast, efficient, and reliable systems.
 I hold an MSc in Computer Science from ETH Zurich and a First Class BSc from the University of Bristol.
 
 Throughout my career, I have worked on projects ranging from backend systems and graph analytics to
